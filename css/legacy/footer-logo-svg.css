@@ -1,0 +1,19 @@
+.cls-1 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3 {
+        fill: currentColor;
+      }
+
+      .cls-4 {
+        clip-path: url(#clip-path);
+      }
+
+      .cls-5 {
+        clip-path: url(#clip-path-2);
+      }
+
+      .cls-6 {
+        clip-path: url(#clip-path-3);
+      }

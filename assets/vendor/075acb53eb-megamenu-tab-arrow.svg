@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="98.982" height="100.061" viewBox="0 0 98.982 100.061">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        filter: url(#Path_630);
+      }
+    </style>
+    <filter id="Path_630" x="0" y="0" width="98.982" height="100.061" filterUnits="userSpaceOnUse">
+      <feOffset dy="13" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="13" result="blur"/>
+      <feFlood flood-color="#282e76" flood-opacity="0.231"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g class="cls-2" transform="matrix(1, 0, 0, 1, 0, 0)">
+    <path id="Path_630-2" data-name="Path 630" class="cls-1" d="M10.709,5.708a3,3,0,0,1,5.42,0l7.588,16.06a3,3,0,0,1-2.71,4.287H6.033a3,3,0,0,1-2.71-4.287Z" transform="translate(35.97 22.01)"/>
+  </g>
+</svg>

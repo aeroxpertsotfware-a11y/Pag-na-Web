@@ -1,0 +1,12 @@
+jQuery(document).ready(function(){if(jQuery('#fullwidth-tabbed .wpb_tabs_nav').length>0){setInterval('createScrollLeftFunc()',100)}
+if(jQuery('body.single-operation_types').length>0){if(window.location.hash=='#goback'){var cval=readCookie('createopstypepos_'+window.nectarLove.postID);if(cval>=0)jQuery('html, body').animate({scrollTop:cval},'slow');parent.location.hash=''}}
+jQuery('li#create-mode-switch > a').on('click',function(e){e.preventDefault();if(jQuery('body').hasClass('create-darkmode')){jQuery('body').removeClass('create-darkmode');createCookie('createlightmode',!0,100)}else{jQuery('body').addClass('create-darkmode');eraseCookie('createlightmode')}});jQuery('a.create-mode-switch-mob').on('click',function(e){e.preventDefault();if(jQuery('body').hasClass('create-darkmode')){jQuery('body').removeClass('create-darkmode');createCookie('createlightmode',!0,100)}else{jQuery('body').addClass('create-darkmode');eraseCookie('createlightmode')}})});function createScrollTopFunc(){if(window.location.hash!='#goback')createCookie('createopstypepos_'+window.nectarLove.postID,jQuery(window).scrollTop(),1)}
+jQuery(window).load(function(){if(jQuery('body.single-operation_types').length>0){setInterval('createScrollTopFunc()',1000)}
+createreferer=jQuery('body').attr('create-referer');if(typeof createreferer!=='undefined'&&createreferer!==!1&&createreferer>0){var tabindex=jQuery('.refertabs div.wpb_tab[create-tab-id="'+createreferer+'"]').index();var taba=jQuery('.refertabs ul.wpb_tabs_nav').children('li.tab-item').eq(tabindex-1).children('a').trigger('click')}});function createScrollLeftFunc(){var currPos=jQuery('#fullwidth-tabbed .wpb_tabs_nav').scrollLeft();if(currPos>100){jQuery('#fullwidth-tabbed .wpb_tabs_nav').addClass('cscrolled')}else jQuery('#fullwidth-tabbed .wpb_tabs_nav').removeClass('cscrolled')}
+function createCookie(name,value,days){var expires;if(days){var date=new Date();date.setTime(date.getTime()+(days*24*60*60*1000));expires="; expires="+date.toGMTString()}else{expires=""}
+document.cookie=encodeURIComponent(name)+"="+encodeURIComponent(value)+expires+"; path=/"}
+function readCookie(name){var nameEQ=encodeURIComponent(name)+"=";var ca=document.cookie.split(';');for(var i=0;i<ca.length;i++){var c=ca[i];while(c.charAt(0)===' ')
+c=c.substring(1,c.length);if(c.indexOf(nameEQ)===0)
+return decodeURIComponent(c.substring(nameEQ.length,c.length))}
+return null}
+function eraseCookie(name){createCookie(name,"",-1)}

@@ -1,0 +1,16 @@
+<svg id="monitor" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.549" height="258.822" viewBox="0 0 287.549 258.822">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.119" y1="-0.044" x2="0.881" y2="1.044" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fe80ff"/>
+      <stop offset="1" stop-color="#d55eff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.112" y1="-0.121" x2="0.888" y2="1.121" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff0ff"/>
+      <stop offset="1" stop-color="#ffbef9"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="0.229" y1="-0.854" x2="0.771" y2="1.854" xlink:href="#linear-gradient"/>
+  </defs>
+  <rect id="Rectangle_361" data-name="Rectangle 361" width="287.549" height="201.313" rx="5.25" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+  <path id="Path_635" data-name="Path 635" d="M21.377,8.75H222.662a14.377,14.377,0,0,1,14.377,14.377v115.02a14.377,14.377,0,0,1-14.377,14.377H21.377A14.377,14.377,0,0,1,7,138.147V23.127A14.377,14.377,0,0,1,21.377,8.75Z" transform="translate(21.755 20.034)" fill="url(#linear-gradient-2)"/>
+  <path id="Path_636" data-name="Path 636" d="M141.647,62H26.627a14.377,14.377,0,0,1,0-28.755h115.02a14.377,14.377,0,1,1,0,28.755Z" transform="translate(59.637 196.818)" fill="url(#linear-gradient-3)"/>
+</svg>

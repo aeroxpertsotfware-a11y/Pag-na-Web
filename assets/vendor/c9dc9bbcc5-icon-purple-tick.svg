@@ -1,0 +1,16 @@
+<svg id="Group_399" data-name="Group 399" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="419" height="419" viewBox="0 0 419 419">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.206" y1="0.166" x2="0.805" y2="0.895" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b510ff"/>
+      <stop offset="1" stop-color="#eb95ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.302" y1="0.168" x2="0.743" y2="0.673" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fdd1ff"/>
+    </linearGradient>
+  </defs>
+  <circle id="Ellipse_1" data-name="Ellipse 1" cx="209.5" cy="209.5" r="209.5" transform="translate(0 -0.001)" fill="url(#linear-gradient)"/>
+  <g id="qulity" transform="translate(98.858 113.29)">
+    <path id="Path_83" data-name="Path 83" d="M87.721,204.276A54.15,54.15,0,0,1,47.5,186.106a27.911,27.911,0,0,1-2.4-3.1L13.253,136.231a27.911,27.911,0,1,1,46.166-31.343l29.53,43.567L181.337,20.349a27.923,27.923,0,0,1,44.938,33.157L133.5,179.157a53.479,53.479,0,0,1-40.583,24.812A29.793,29.793,0,0,1,87.721,204.276Z" transform="translate(-7.984 -9.004)" fill="url(#linear-gradient-2)"/>
+  </g>
+</svg>

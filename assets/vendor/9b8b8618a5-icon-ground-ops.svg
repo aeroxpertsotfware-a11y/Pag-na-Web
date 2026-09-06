@@ -1,0 +1,23 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="425" height="301.883" viewBox="0 0 425 301.883">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.184" y1="-2.338" x2="0.817" y2="-0.317" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffc2b8"/>
+      <stop offset="0.03" stop-color="#fff6c5"/>
+      <stop offset="1" stop-color="#ffcba0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-0.606" y1="-2.378" x2="1.612" y2="-1.96" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="0.146" y1="-1.546" x2="0.854" y2="-0.84" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff7a43"/>
+      <stop offset="1" stop-color="#ffb370"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="0.146" y1="-2.948" x2="0.853" y2="-2.241" xlink:href="#linear-gradient-3"/>
+    <linearGradient id="linear-gradient-5" x1="0.146" y1="-0.318" x2="0.853" y2="0.389" xlink:href="#linear-gradient-3"/>
+  </defs>
+  <g id="Group_100" data-name="Group 100">
+    <path id="Path_92" data-name="Path 92" d="M12.663,68.962,7.69,46.65C50.3,37.107,88.335,29.311,128.658,21.112,154.33,15.87,180.539,10.494,208.5,4.58l4.7,22.312c-28.091,5.914-54.3,11.29-80.108,16.532C92.905,51.623,55,59.419,12.529,68.827Z" transform="translate(95.67 56.979)" fill="url(#linear-gradient)"/>
+    <rect id="Rectangle_58" data-name="Rectangle 58" width="22.849" height="121.371" transform="translate(109.985 186.737) rotate(-69.82)" fill="url(#linear-gradient-2)"/>
+    <path id="Path_93" data-name="Path 93" d="M65.188,136.336a65.188,65.188,0,1,1,65.188-65.188A65.336,65.336,0,0,1,65.188,136.336Zm0-107.527a42.339,42.339,0,1,0,42.339,42.339A42.334,42.334,0,0,0,65.188,28.809Z" transform="translate(0 74.148)" fill="url(#linear-gradient-3)"/>
+    <path id="Path_94" data-name="Path 94" d="M81.048,143.136a65.188,65.188,0,1,1,65.188-65.188A65.336,65.336,0,0,1,81.048,143.136Zm0-107.527a42.339,42.339,0,1,0,42.339,42.339A42.333,42.333,0,0,0,81.048,35.609Z" transform="translate(197.312 158.745)" fill="url(#linear-gradient-4)"/>
+    <path id="Path_95" data-name="Path 95" d="M87.108,130.376A65.188,65.188,0,1,1,152.3,65.188,65.336,65.336,0,0,1,87.108,130.376Zm0-107.527a42.339,42.339,0,1,0,42.339,42.339A42.334,42.334,0,0,0,87.108,22.849Z" transform="translate(272.704)" fill="url(#linear-gradient-5)"/>
+  </g>
+</svg>

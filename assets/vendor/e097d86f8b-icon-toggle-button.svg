@@ -1,0 +1,28 @@
+<svg id="toggle-button_1_" data-name="toggle-button (1)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="228.847" height="228.846" viewBox="0 0 228.847 228.846">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.204" y1="-0.166" x2="0.796" y2="1.166" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#6be8a7"/>
+      <stop offset="1" stop-color="#01b59c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.221" y1="-0.478" x2="0.78" y2="1.478" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#effff4"/>
+      <stop offset="1" stop-color="#d1ffec"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="0.147" y1="0.147" x2="0.853" y2="0.853" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="0.204" y1="-0.166" x2="0.796" y2="1.166" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffa58d"/>
+      <stop offset="1" stop-color="#fe848a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="0.221" y1="-0.478" x2="0.78" y2="1.478" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff1f3"/>
+      <stop offset="1" stop-color="#ffd3da"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="0.147" y1="0.147" x2="0.853" y2="0.853" xlink:href="#linear-gradient-4"/>
+  </defs>
+  <path id="Path_639" data-name="Path 639" d="M183.825,5.833H56.688a50.855,50.855,0,0,0,0,101.709H183.825a50.855,50.855,0,1,0,0-101.709Z" transform="translate(-5.833 -5.833)" fill="url(#linear-gradient)"/>
+  <path id="Path_640" data-name="Path 640" d="M35.15,60.577a25.427,25.427,0,0,1,0-50.855H162.286a25.427,25.427,0,1,1,0,50.855Z" transform="translate(15.705 15.705)" fill="url(#linear-gradient-2)"/>
+  <circle id="Ellipse_58" data-name="Ellipse 58" cx="50.855" cy="50.855" r="50.855" transform="translate(127.137 0)" fill="url(#linear-gradient-3)"/>
+  <path id="Path_641" data-name="Path 641" d="M183.825,25.278H56.688a50.855,50.855,0,0,0,0,101.709H183.825a50.855,50.855,0,0,0,0-101.709Z" transform="translate(-5.833 101.859)" fill="url(#linear-gradient-4)"/>
+  <path id="Path_642" data-name="Path 642" d="M35.15,80.021a25.427,25.427,0,0,1,0-50.855H162.286a25.427,25.427,0,1,1,0,50.855Z" transform="translate(15.705 123.397)" fill="url(#linear-gradient-5)"/>
+  <circle id="Ellipse_59" data-name="Ellipse 59" cx="50.855" cy="50.855" r="50.855" transform="translate(0 127.137)" fill="url(#linear-gradient-6)"/>
+</svg>

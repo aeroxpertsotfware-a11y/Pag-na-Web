@@ -614,11 +614,11 @@ body .nectar-milestone .subject { letter-spacing: .5px; font-size: 14px; line-he
 body .nectar-button.large.see-through, body .nectar-button.large.see-through-2, body .nectar-button.large.see-through-3 { border-width: 1px; color: #0B153C !important; }
 .nectar-button.large.see-through-2:hover { color: white !important; }
 .icon-salient-check:before { background-size: contain; color: transparent; background-repeat: no-repeat; }
-.flight-tick-icons .icon-salient-check:before { background-image: url(/wp-content/uploads/2023/10/icon-blue-tick.svg); }
-.ground-ops-tick-icons .icon-salient-check:before { background-image: url(/wp-content/uploads/2023/10/icon-orange-tick.svg); }
-.cam-tick-icons .icon-salient-check:before { background-image: url(/wp-content/uploads/2023/10/icon-purple-tick.svg); }
-.fbo-tick-icons .icon-salient-check:before { background-image: url(/wp-content/uploads/2023/10/icon-green-tick.svg); }
-.stores-tick-icons .icon-salient-check:before { background-image: url(/wp-content/uploads/2023/10/icon-yellow-tick.svg); }
+.flight-tick-icons .icon-salient-check:before { background-image: url("../../assets/vendor/79ad54b92c-icon-blue-tick.svg"); }
+.ground-ops-tick-icons .icon-salient-check:before { background-image: url("../../assets/vendor/c6102def66-icon-orange-tick.svg"); }
+.cam-tick-icons .icon-salient-check:before { background-image: url("../../assets/vendor/c9dc9bbcc5-icon-purple-tick.svg"); }
+.fbo-tick-icons .icon-salient-check:before { background-image: url("../../assets/vendor/bee5d38f7d-icon-green-tick.svg"); }
+.stores-tick-icons .icon-salient-check:before { background-image: url("../../assets/vendor/1eb4a4d391-icon-yellow-tick.svg"); }
 .row .col .iwithtext .iwt-icon img:not([srcset]) { margin-top: 9px; }
 .nectar-post-grid .meta-category .style-button { border-radius: 5px; }
 .banner-icons-row .iwithtext .iwt-text { padding-left: 23px; }

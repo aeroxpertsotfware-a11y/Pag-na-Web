@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="433.327" height="302.756" viewBox="0 0 433.327 302.756">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_96" data-name="Path 96" d="M228.928,42.765H142.486V7.6H122.873V42.765H36.431A30.015,30.015,0,0,0,6.45,72.746V96H26.064V72.746A10.344,10.344,0,0,1,36.431,62.379h192.5A10.344,10.344,0,0,1,239.3,72.746V96h19.614V72.746A30.015,30.015,0,0,0,228.928,42.765Z" transform="translate(-6.45 -7.6)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.149" y1="-0.103" x2="0.851" y2="1.102" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#6be8a7"/>
+      <stop offset="1" stop-color="#01b59c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.149" y1="-0.102" x2="0.851" y2="1.102" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="0.149" y1="-0.102" x2="0.851" y2="1.102" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1" data-name="Layer 1" transform="translate(0 -0.01)">
+    <g id="Group_101" data-name="Group 101" transform="translate(90.364 106.345)" clip-path="url(#clip-path)">
+      <rect id="Rectangle_59" data-name="Rectangle 59" width="8.126" height="88.263" transform="translate(0.14 0)" fill="#ccffd5"/>
+      <rect id="Rectangle_60" data-name="Rectangle 60" width="8.126" height="88.263" transform="translate(8.266 0)" fill="#cbfed5"/>
+      <rect id="Rectangle_61" data-name="Rectangle 61" width="8.126" height="88.263" transform="translate(16.392 0)" fill="#cafed5"/>
+      <rect id="Rectangle_62" data-name="Rectangle 62" width="8.126" height="88.263" transform="translate(24.517 0)" fill="#c9fdd5"/>
+      <rect id="Rectangle_63" data-name="Rectangle 63" width="8.126" height="88.263" transform="translate(32.643 0)" fill="#c8fdd4"/>
+      <rect id="Rectangle_64" data-name="Rectangle 64" width="8.126" height="88.263" transform="translate(40.769 0)" fill="#c7fcd4"/>
+      <rect id="Rectangle_65" data-name="Rectangle 65" width="8.126" height="88.263" transform="translate(48.895 0)" fill="#c6fbd4"/>
+      <rect id="Rectangle_66" data-name="Rectangle 66" width="8.126" height="88.263" transform="translate(57.02 0)" fill="#c5fbd4"/>
+      <rect id="Rectangle_67" data-name="Rectangle 67" width="8.126" height="88.263" transform="translate(65.146 0)" fill="#c4fad4"/>
+      <rect id="Rectangle_68" data-name="Rectangle 68" width="8.126" height="88.263" transform="translate(73.412 0)" fill="#c3fad4"/>
+      <rect id="Rectangle_69" data-name="Rectangle 69" width="8.126" height="88.263" transform="translate(81.538 0)" fill="#c2f9d4"/>
+      <rect id="Rectangle_70" data-name="Rectangle 70" width="8.126" height="88.263" transform="translate(89.664 0)" fill="#c1f8d4"/>
+      <rect id="Rectangle_71" data-name="Rectangle 71" width="8.126" height="88.263" transform="translate(97.789 0)" fill="#c0f8d3"/>
+      <rect id="Rectangle_72" data-name="Rectangle 72" width="8.126" height="88.263" transform="translate(105.915 0)" fill="#bff7d3"/>
+      <rect id="Rectangle_73" data-name="Rectangle 73" width="8.126" height="88.263" transform="translate(114.041 0)" fill="#bef7d3"/>
+      <rect id="Rectangle_74" data-name="Rectangle 74" width="8.126" height="88.263" transform="translate(122.167 0)" fill="#bdf6d3"/>
+      <rect id="Rectangle_75" data-name="Rectangle 75" width="8.126" height="88.263" transform="translate(130.292 0)" fill="#bbf5d3"/>
+      <rect id="Rectangle_76" data-name="Rectangle 76" width="8.126" height="88.263" transform="translate(138.418 0)" fill="#baf5d3"/>
+      <rect id="Rectangle_77" data-name="Rectangle 77" width="8.126" height="88.263" transform="translate(146.544 0)" fill="#b9f4d3"/>
+      <rect id="Rectangle_78" data-name="Rectangle 78" width="8.126" height="88.263" transform="translate(154.81 0)" fill="#b8f4d2"/>
+      <rect id="Rectangle_79" data-name="Rectangle 79" width="8.126" height="88.263" transform="translate(162.936 0)" fill="#b7f3d2"/>
+      <rect id="Rectangle_80" data-name="Rectangle 80" width="8.126" height="88.263" transform="translate(171.061 0)" fill="#b6f2d2"/>
+      <rect id="Rectangle_81" data-name="Rectangle 81" width="8.126" height="88.263" transform="translate(179.187 0)" fill="#b5f2d2"/>
+      <rect id="Rectangle_82" data-name="Rectangle 82" width="8.126" height="88.263" transform="translate(187.313 0)" fill="#b4f1d2"/>
+      <rect id="Rectangle_83" data-name="Rectangle 83" width="8.126" height="88.263" transform="translate(195.439 0)" fill="#b3f1d2"/>
+      <rect id="Rectangle_84" data-name="Rectangle 84" width="8.126" height="88.263" transform="translate(203.564 0)" fill="#b2f0d2"/>
+      <rect id="Rectangle_85" data-name="Rectangle 85" width="8.126" height="88.263" transform="translate(211.69 0)" fill="#b1efd2"/>
+      <rect id="Rectangle_86" data-name="Rectangle 86" width="8.126" height="88.263" transform="translate(219.816 0)" fill="#b0efd1"/>
+      <rect id="Rectangle_87" data-name="Rectangle 87" width="8.126" height="88.263" transform="translate(227.942 0)" fill="#afeed1"/>
+      <rect id="Rectangle_88" data-name="Rectangle 88" width="8.126" height="88.263" transform="translate(236.207 0)" fill="#aeeed1"/>
+      <rect id="Rectangle_89" data-name="Rectangle 89" width="8.126" height="88.263" transform="translate(244.333 0)" fill="#adedd1"/>
+    </g>
+    <path id="Path_97" data-name="Path 97" d="M177.97,116.713H38.992A30.673,30.673,0,0,1,8.31,86.031V30.692A30.673,30.673,0,0,1,38.992.01H177.97a30.673,30.673,0,0,1,30.682,30.682V86.031A30.673,30.673,0,0,1,177.97,116.713ZM38.992,23.687a7.025,7.025,0,0,0-7,7V86.031a6.907,6.907,0,0,0,7,6.865H177.97a7,7,0,0,0,7-6.865V30.692a7.025,7.025,0,0,0-7-7H38.992Z" transform="translate(108.113 0)" fill="url(#linear-gradient)"/>
+    <path id="Path_98" data-name="Path 98" d="M170.081,130.253H30.542A30.613,30.613,0,0,1,0,99.711v-55.9A30.613,30.613,0,0,1,30.542,13.27H170.081a30.613,30.613,0,0,1,30.542,30.542v55.9A30.613,30.613,0,0,1,170.081,130.253ZM30.542,37.227a6.726,6.726,0,0,0-6.725,6.725v55.9a6.726,6.726,0,0,0,6.725,6.725H170.081a6.726,6.726,0,0,0,6.725-6.725v-55.9a6.726,6.726,0,0,0-6.725-6.725Z" transform="translate(0 172.512)" fill="url(#linear-gradient-2)"/>
+    <path id="Path_99" data-name="Path 99" d="M186.551,130.123H47.292A30.673,30.673,0,0,1,16.61,99.441V43.962A30.673,30.673,0,0,1,47.292,13.28H186.55a30.673,30.673,0,0,1,30.682,30.682V99.441a30.673,30.673,0,0,1-30.682,30.682ZM47.292,37.1a6.876,6.876,0,0,0-6.865,6.865V99.441a6.876,6.876,0,0,0,6.865,6.865H186.55a6.876,6.876,0,0,0,6.865-6.865V43.962A6.876,6.876,0,0,0,186.55,37.1H47.292Z" transform="translate(216.095 172.642)" fill="url(#linear-gradient-3)"/>
+  </g>
+</svg>

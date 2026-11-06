@@ -1026,6 +1026,11 @@
   font-size: 13px;
 }
 
+.aeroxpert-footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+.aeroxpert-footer-bottom .aeroxpert-footer-legal a { color: rgba(255, 255, 255, .78); text-decoration: none; }
+.aeroxpert-footer-bottom .aeroxpert-footer-legal a:hover,
+.aeroxpert-footer-bottom .aeroxpert-footer-legal a:focus-visible { color: #49a5f8; text-decoration: underline; }
+
 /* Elementos informativos del menú de soluciones, sin navegación. */
 #header-outer #top #menu-item-3270 > ul.aeroxpert-solutions-card {
   font-family: 'co-headline', sans-serif !important;

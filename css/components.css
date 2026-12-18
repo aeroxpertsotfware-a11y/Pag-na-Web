@@ -277,7 +277,30 @@
   width: 155%;
 }
 
-/* Resumen funcional del hero: reemplaza la composición de capturas por iconos claros. */
+/* Hero limpio: sin composición de pantallas ni bloques de iconos. */
+.aeroxpert-hero {
+  min-height: 560px !important;
+  padding-top: clamp(150px, 14vh, 190px) !important;
+  padding-bottom: clamp(70px, 9vh, 105px) !important;
+  box-sizing: border-box;
+}
+
+.aeroxpert-hero h1 {
+  margin-bottom: 24px !important;
+}
+
+.aeroxpert-hero .nectar-responsive-text {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.hero-clean-spacer,
+#fws_69c6787840683,
+#fws_69c6787840f90 {
+  display: none !important;
+}
+
+/* Estilos conservados para evitar regresiones si el resumen funcional se reutiliza. */
 .hero-capabilities {
   width: min(1040px, calc(100vw - 48px));
   margin: clamp(34px, 5vh, 58px) auto 0;
@@ -319,10 +342,6 @@
   font-size: 13px;
   font-weight: 700;
   line-height: 1.25;
-}
-
-#fws_69c6787840f90 {
-  display: none !important;
 }
 
 .aeroxpert-person-card {
@@ -411,7 +430,7 @@
 .banner-icons-row {
   position: relative !important;
   z-index: 3;
-  margin-top: clamp(32px, 5vh, 54px) !important;
+  margin-top: clamp(46px, 6vh, 68px) !important;
   padding-top: 0 !important;
   transform: none;
 }
@@ -662,6 +681,12 @@
 }
 
 @media (max-width: 999px) {
+  .aeroxpert-hero {
+    min-height: auto !important;
+    padding-top: 135px !important;
+    padding-bottom: 72px !important;
+  }
+
   .hero-capabilities {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -689,6 +714,15 @@
 }
 
 @media (max-width: 690px) {
+  .aeroxpert-hero {
+    padding-top: 118px !important;
+    padding-bottom: 56px !important;
+  }
+
+  .aeroxpert-hero h1 {
+    margin-bottom: 18px !important;
+  }
+
   .hero-capabilities {
     width: calc(100vw - 32px);
     margin-top: 30px;
